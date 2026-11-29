@@ -1,0 +1,101 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "The Party",
+  "group": "Party"
+ },
+ "rows": {
+  "type": "slider",
+  "label": "Members shown",
+  "value": 5,
+  "min": 2,
+  "max": 5,
+  "step": 1,
+  "group": "Party"
+ },
+ "activeMinutes": {
+  "type": "number",
+  "label": "In chat now means spoke in the last (minutes)",
+  "value": 10,
+  "min": 1,
+  "max": 120,
+  "group": "Party"
+ },
+ "hostTitle": {
+  "type": "text",
+  "label": "Name for the broadcaster",
+  "value": "Broadcaster",
+  "group": "Party"
+ },
+ "modTitle": {
+  "type": "text",
+  "label": "Name for moderators",
+  "value": "Warden (mod)",
+  "group": "Party"
+ },
+ "vipTitle": {
+  "type": "text",
+  "label": "Name for VIPs",
+  "value": "Bard (VIP)",
+  "group": "Party"
+ },
+ "activeText": {
+  "type": "text",
+  "label": "Word for in chat",
+  "value": "in chat now",
+  "group": "Party"
+ },
+ "restingText": {
+  "type": "text",
+  "label": "Word for away",
+  "value": "resting",
+  "group": "Party"
+ },
+ "forget": {
+  "type": "button",
+  "label": "Forget the party",
+  "group": "Party"
+ },
+ "parchment": {
+  "type": "dropdown",
+  "label": "Parchment",
+  "value": "vellum",
+  "options": {
+   "vellum": "Vellum",
+   "aged": "Aged",
+   "ash": "Ash"
+  },
+  "group": "Look"
+ },
+ "rune": {
+  "type": "colorpicker",
+  "label": "Rune colour",
+  "value": "#6FD3C2",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

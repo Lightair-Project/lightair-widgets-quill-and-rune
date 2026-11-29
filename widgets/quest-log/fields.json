@@ -1,0 +1,76 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Quest Log",
+  "group": "Quests"
+ },
+ "quests": {
+  "type": "textfield",
+  "label": "Quests (one per line, up to 5; | adds a note; done: at the start ticks it)",
+  "value": "done:Reach 200 followers\ndone:Clear the Marsh Crypt\nSlay the Wyrm of Ash|2 of 3 strikes\nBrew 10 healing draughts|6 of 10\nFind the lantern vault",
+  "group": "Quests"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "Note on a finished quest",
+  "value": "Completed",
+  "group": "Quests"
+ },
+ "tick": {
+  "type": "button",
+  "label": "Tick the current quest",
+  "group": "Quests"
+ },
+ "untick": {
+  "type": "button",
+  "label": "Take back the last tick",
+  "group": "Quests"
+ },
+ "clear": {
+  "type": "button",
+  "label": "Clear every tick",
+  "group": "Quests"
+ },
+ "parchment": {
+  "type": "dropdown",
+  "label": "Parchment",
+  "value": "vellum",
+  "options": {
+   "vellum": "Vellum",
+   "aged": "Aged",
+   "ash": "Ash"
+  },
+  "group": "Look"
+ },
+ "rune": {
+  "type": "colorpicker",
+  "label": "Rune colour",
+  "value": "#6FD3C2",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

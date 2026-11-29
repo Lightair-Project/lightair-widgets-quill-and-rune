@@ -1,0 +1,105 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Level up",
+  "group": "Goal"
+ },
+ "unit": {
+  "type": "text",
+  "label": "What is counted (shown after the target)",
+  "value": "followers",
+  "group": "Goal"
+ },
+ "counts": {
+  "type": "dropdown",
+  "label": "Counts",
+  "value": "follow",
+  "options": {
+   "follow": "Follows",
+   "sub": "Subs",
+   "paid": "Donations (money)",
+   "cheer": "Cheers (bits)"
+  },
+  "group": "Goal"
+ },
+ "target": {
+  "type": "number",
+  "label": "Target",
+  "value": 400,
+  "min": 1,
+  "group": "Goal"
+ },
+ "startAt": {
+  "type": "number",
+  "label": "Already have",
+  "value": 0,
+  "min": 0,
+  "group": "Goal"
+ },
+ "level": {
+  "type": "number",
+  "label": "Starting level",
+  "value": 1,
+  "min": 1,
+  "max": 99,
+  "group": "Goal"
+ },
+ "countTests": {
+  "type": "checkbox",
+  "label": "Count test events",
+  "value": false,
+  "group": "Goal"
+ },
+ "levelUp": {
+  "type": "button",
+  "label": "Level up (next level, bar starts again)",
+  "group": "Goal"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Start counting again",
+  "group": "Goal"
+ },
+ "parchment": {
+  "type": "dropdown",
+  "label": "Parchment",
+  "value": "vellum",
+  "options": {
+   "vellum": "Vellum",
+   "aged": "Aged",
+   "ash": "Ash"
+  },
+  "group": "Look"
+ },
+ "rune": {
+  "type": "colorpicker",
+  "label": "Rune colour",
+  "value": "#6FD3C2",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 1,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}
